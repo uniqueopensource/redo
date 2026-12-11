@@ -1,7 +1,7 @@
 # Redo
 
-[![Tests](https://github.com/Unique50101/redo/actions/workflows/test.yml/badge.svg)](https://github.com/Unique50101/redo/actions/workflows/test.yml)
-[![Release](https://img.shields.io/github/v/release/Unique50101/redo)](https://github.com/Unique50101/redo/releases)
+[![Tests](https://github.com/uniqueopensource/redo/actions/workflows/test.yml/badge.svg)](https://github.com/uniqueopensource/redo/actions/workflows/test.yml)
+[![Release](https://img.shields.io/github/v/release/uniqueopensource/redo)](https://github.com/uniqueopensource/redo/releases)
 ![Runtime](https://img.shields.io/badge/Node-24-43853d)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -14,7 +14,7 @@
 Copy [the example workflow](docs/workflow.yml) to `.github/workflows/redo.yml` on your default branch. Replace its two example checks with manual tests and file globs for your project. Include shared components and dependencies that can affect each check. The action step is:
 
 ```yaml
-- uses: Unique50101/redo@v1.0.0
+- uses: uniqueopensource/redo@v1.0.0
   with:
     checks: |
       [{"id":"checkout","label":"Place a test order","paths":["src/checkout/**","src/shared/payments/**"]}]
