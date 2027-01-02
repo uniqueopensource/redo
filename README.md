@@ -1,11 +1,36 @@
-# Redo
+<div align="center">
+
+<h1>Redo</h1>
+
+**Know which manual checks to repeat after a push.**
+
+One checklist comment on each pull request, kept up to date.
+
+[Website](https://uniqueoss.com) · [Releases](https://github.com/uniqueopensource/redo/releases) · [Issues](https://github.com/uniqueopensource/redo/issues)
 
 [![Tests](https://github.com/uniqueopensource/redo/actions/workflows/test.yml/badge.svg)](https://github.com/uniqueopensource/redo/actions/workflows/test.yml)
 [![Release](https://img.shields.io/github/v/release/uniqueopensource/redo)](https://github.com/uniqueopensource/redo/releases)
 ![Runtime](https://img.shields.io/badge/Node-24-43853d)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/redo?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/redo/stargazers)
 
-**Know which manual checks to repeat after a push.** Redo keeps one checklist comment on a pull request. Each sign-off records the tested commit. When a developer pushes again, Redo compares the new commit with each check’s last sign-off and names the first matching changed path.
+</div>
+
+Run one of these in your repository. It saves the workflow, ready for you to edit.
+
+**Windows (PowerShell)**
+
+```powershell
+New-Item -ItemType Directory -Force .github/workflows | Out-Null; irm https://raw.githubusercontent.com/uniqueopensource/redo/main/docs/workflow.yml -OutFile .github/workflows/redo.yml
+```
+
+**macOS and Linux (Terminal)**
+
+```sh
+curl -fsSL --create-dirs -o .github/workflows/redo.yml https://raw.githubusercontent.com/uniqueopensource/redo/main/docs/workflow.yml
+```
+
+Redo keeps one checklist comment on a pull request. Each sign-off records the tested commit. When a developer pushes again, Redo compares the new commit with each check’s last sign-off and names the first matching changed path.
 
 ![Animated example showing two manual checks signed off, then the session icon check reopening after a renderer change](docs/redo.gif)
 
