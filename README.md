@@ -73,8 +73,9 @@ The example uses the base repository workflow for fork PRs. Redo reads GitHub AP
 Deleted and renamed files count, including the old name. If history diverges or a comparison reaches GitHub’s 300-file limit without a match, Redo requests another check. Comparisons use the net change between the signed and current commits. Team-maintained path mappings determine the scope.
 
 <!-- CONTRIBUTORS:START -->
-<h2>Contributors <a href="https://github.com/uniqueopensource/redo/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/redo/main/.github/contributors/count.svg" alt="1" height="20" align="top"/></a></h2>
+<h2>Contributors <a href="https://github.com/uniqueopensource/redo/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/redo/main/.github/contributors/count.svg" alt="2" height="20" align="top"/></a></h2>
 <p>
   <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/redo/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/claude" title="claude"><img src="https://raw.githubusercontent.com/uniqueopensource/redo/main/.github/contributors/claude.svg" width="40" height="40" alt="claude"/></a>
 </p>
 <!-- CONTRIBUTORS:END -->
