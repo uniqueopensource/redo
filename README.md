@@ -12,7 +12,6 @@ One checklist comment on each pull request, kept up to date.
 [![Release](https://img.shields.io/github/v/release/uniqueopensource/redo)](https://github.com/uniqueopensource/redo/releases)
 ![Runtime](https://img.shields.io/badge/Node-24-43853d)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/redo?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/redo/stargazers)
 
 </div>
 
